@@ -1,0 +1,4 @@
+interface:
+  display_name: "Cut Grid Assets"
+  short_description: "Slice grid asset sheets into PNGs"
+  default_prompt: "Use $cut-grid-assets to slice this asset sheet into individual PNG files."
