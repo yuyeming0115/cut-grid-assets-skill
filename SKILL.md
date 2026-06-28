@@ -7,7 +7,7 @@ description: Slice grid-based asset sheets into individual PNG files. Use when t
 
 ## Overview
 
-Use the local `asset-grid-cutter` project to split grid asset sheets into individual PNG files. Prefer the CLI for repeatable batch work and the GUI when the user wants a point-and-click workflow.
+Use the local `asset-grid-cutter` project to split grid asset sheets into individual PNG files. Prefer the CLI for repeatable batch work and the GUI when the user wants a point-and-click workflow with preview inspection.
 
 Default local project path:
 
@@ -73,7 +73,7 @@ cd "/Users/zoe/Desktop/GitWork/AI 素材处理站/asset-grid-cutter"
 python3 asset_grid_cutter_gui.py
 ```
 
-Use the GUI when the user wants to manually choose files/folders, adjust row/column values, or avoid terminal commands.
+Use the GUI when the user wants to manually choose files/folders, adjust row/column values, inspect the generated preview in-window, open the output folder, or avoid terminal commands.
 
 ## Validation
 
